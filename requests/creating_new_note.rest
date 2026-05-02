@@ -1,0 +1,13 @@
+GET http://localhost:3001/api/notes/
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "VS code rest client is a pretty handy tool",
+    "important": true
+}
+
+# Content-Type header is required to tell the server that we are sending JSON data.
+# '###' is used to separate different requests in the same file
